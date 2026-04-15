@@ -1,0 +1,160 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRICA DIGITAL TECHNOLOGY SARL</title>
+    <link rel="stylesheet" href="adt.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sekuya&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>AFRICA DIGITAL TECHNOLOGY SARL</h1>
+    <img src="LOGO.jpg" alt="Logo Africa Digital Technology" class="logo">
+  </header>
+  <p>Africa Digital Technology est une agence de Communication et de Formation aux métiers professionnels</p>
+   <nav>
+    <ul class="nav-buttons">
+      <li><a href="#formations">NOS FORMATIONS</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+
+  <section id="formations">
+    <h2>NOS FORMATIONS</h2>
+    <p>Découvrez nos programmes de formation en communication, digital, et métiers professionnels.</p>
+
+    <div class="formations-grid">
+      <div class="formation-card">
+        <img src="2.jpg" alt="Digital Business" loading="lazy">
+        <h3>FORMATION PROFESSIONNELLE</h3>
+        <button class="btn-inscription" onclick="toggleInscription(this)">S'inscrire</button>
+        <div class="inscription-options" style="display: none;">
+          <a href="https://wa.me/22605582158" class="btn-whatsapp" target="_blank">S'inscrire à BOBO</a>
+          <a href="https://wa.me/22607582158" class="btn-whatsapp" target="_blank">S'inscrire à OUAGA</a>
+        </div>
+      </div>
+
+      <div class="formation-card">
+        <img src="4.jpg" alt="Développement Web" loading="lazy">
+        <h3>3 CERTIFICATS PROFESSIONNELS</h3>
+        <button class="btn-inscription" onclick="toggleInscription(this)">S'inscrire</button>
+        <div class="inscription-options" style="display: none;">
+          <a href="https://wa.me/22605582158" class="btn-whatsapp" target="_blank">S'inscrire à BOBO</a>
+          <a href="https://wa.me/22607582158" class="btn-whatsapp" target="_blank">S'inscrire à OUAGA</a>
+        </div>
+      </div>
+
+       <div class="formation-card">
+        <img src="5.jpg" alt="Développement Web" loading="lazy">
+        <h3>FORMATION PROFESSIONNELLE</h3>
+        <button class="btn-inscription" onclick="toggleInscription(this)">S'inscrire</button>
+        <div class="inscription-options" style="display: none;">
+          <a href="https://wa.me/22605582158" class="btn-whatsapp" target="_blank">S'inscrire à BOBO</a>
+          <a href="https://wa.me/22607582158" class="btn-whatsapp" target="_blank">S'inscrire à OUAGA</a>
+        </div>
+      </div>
+
+       <div class="formation-card">
+        <img src="6.jpg" alt="Développement Web" loading="lazy">
+        <h3>DEVENEZ UN PROFESSIONNEL QUALIFIE</h3>
+        <button class="btn-inscription" onclick="toggleInscription(this)">S'inscrire</button>
+        <div class="inscription-options" style="display: none;">
+          <a href="https://wa.me/22605582158" class="btn-whatsapp" target="_blank">S'inscrire à BOBO</a>
+          <a href="https://wa.me/22607582158" class="btn-whatsapp" target="_blank">S'inscrire à OUAGA</a>
+        </div>
+      </div>
+
+       <div class="formation-card">
+        <img src="7.jpg" alt="Développement Web" loading="lazy">
+        <h3>DIGITAL BUSINESS</h3>
+        <button class="btn-inscription" onclick="toggleInscription(this)">S'inscrire</button>
+        <div class="inscription-options" style="display: none;">
+          <a href="https://wa.me/22605582158" class="btn-whatsapp" target="_blank">S'inscrire à BOBO</a>
+          <a href="https://wa.me/22607582158" class="btn-whatsapp" target="_blank">S'inscrire à OUAGA</a>
+        </div>
+      </div>
+
+       <div class="formation-card">
+        <img src="8.jpg" alt="Développement Web" loading="lazy">
+        <h3>ENERGIE SOLAIRE ET INITIATION EN ELECTRICITE BÂTIMENT</h3>
+        <button class="btn-inscription" onclick="toggleInscription(this)">S'inscrire</button>
+        <div class="inscription-options" style="display: none;">
+          <a href="https://wa.me/22605582158" class="btn-whatsapp" target="_blank">S'inscrire à BOBO</a>
+          <a href="https://wa.me/22607582158" class="btn-whatsapp" target="_blank">S'inscrire à OUAGA</a>
+        </div>
+      </div>
+
+         <div class="formation-card">
+          <img src="9.jpg" alt="Développement Web" loading="lazy">
+          <h3>MAINTENANCE INFORMATIQUE</h3>
+          <button class="btn-inscription" onclick="toggleInscription(this)">S'inscrire</button>
+          <div class="inscription-options" style="display: none;">
+            <a href="https://wa.me/22605582158" class="btn-whatsapp" target="_blank">S'inscrire à BOBO</a>
+            <a href="https://wa.me/22607582158" class="btn-whatsapp" target="_blank">S'inscrire à OUAGA</a>
+          </div>
+        </div>
+
+    </div>
+  </section>
+
+  <script>
+    function toggleInscription(button) {
+      const options = button.nextElementSibling;
+      const isVisible = options.style.display === 'flex';
+      
+      // Masquer toutes les options d'inscription
+      document.querySelectorAll('.inscription-options').forEach(opt => {
+        opt.style.display = 'none';
+      });
+      
+      // Afficher les options de cette carte si elles étaient masquées
+      if (!isVisible) {
+        options.style.display = 'flex';
+      }
+    }
+  </script>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <p>COMMENT S'INSCRIRE ?</p>
+    <p>Pour vous inscrire, cliquez sur le bouton "S'inscrire" de la formation qui vous intéresse, puis choisissez votre ville (BOBO ou OUAGA) pour être redirigé vers WhatsApp et finaliser votre inscription.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: info@africa-digital-technology.com</p>
+    <p>Téléphone: +226 07 58 21 58 / +226 0558 21 58</p>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>AFRICA DIGITAL TECHNOLOGY SARL</h3>
+        <p>Agence de Communication et de Formation aux métiers professionnels</p>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p>Email: info@africa-digital-technology.com</p>
+        <p>Téléphone: +226 07 58 21 58 / +226 0558 21 58</p>
+      </div>
+      <div class="footer-section">
+        <h4>Nos Services</h4>
+        <ul>
+          <li>Formations professionnelles</li>
+          <li>Communication digitale</li>
+          <li>Conseil en stratégie</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AFRICA DIGITAL TECHNOLOGY SARL. Tous droits réservés.</p>
+    </div>
+  </footer>
+</body>
+</html>
